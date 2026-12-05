@@ -7,7 +7,7 @@ to **LLM-powered applications** such as RAG systems and AI agents.
 
 ---
 
-# AI Engineer / LLM Engineer Profile
+# AI Engineer
 
 - Building **LLM-based applications** using modern AI stacks
 - Designing **RAG (Retrieval-Augmented Generation) systems**
